@@ -150,6 +150,25 @@ img { max-width: 100%; display: block; }
 .tarjeta h3 { font-family: var(--titulo); font-weight: 400; margin: 0; font-size: 1.4rem; }
 .autor { color: var(--acento); margin: 0.2rem 0 1rem; }
 
+/* Lista de cuentos */
+.lista-cuentos {
+  list-style: none;
+  padding: 0;
+  margin: 2rem 0 0;
+  columns: 3 260px;
+  column-gap: 3rem;
+}
+.lista-cuentos li {
+  break-inside: avoid;
+  font-family: var(--titulo);
+  text-transform: uppercase;
+  font-size: 1rem;
+  letter-spacing: 0.03em;
+  line-height: 1.4;
+  padding: 0.6rem 0;
+  border-bottom: 1px solid rgba(233, 228, 200, 0.3);
+}
+
 /* Áreas y docentes */
 .areas {
   list-style: none;
@@ -210,6 +229,7 @@ img { max-width: 100%; display: block; }
   border-radius: 6px;
 }
 .comprar p { margin: 0; }
+.comprar a { color: var(--crema); font-weight: 600; text-decoration: underline; }
 .comprar-titulo {
   font-family: var(--titulo);
   font-size: 1.6rem;
@@ -219,11 +239,16 @@ img { max-width: 100%; display: block; }
 .pie {
   background: var(--selva-oscura);
   color: var(--crema);
-  text-align: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1.5rem;
   padding: 2rem 1rem;
   font-size: 0.9rem;
 }
+.logo-pie { width: 64px; height: auto; }
 .pie p { margin: 0.2rem 0; }
+@media (max-width: 560px) { .pie { flex-direction: column; text-align: center; gap: 1rem; } }
 
 /* Celular */
 @media (max-width: 760px) {
