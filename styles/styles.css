@@ -1,0 +1,237 @@
+/* Voces de la selva — colores tomados de la tapa */
+:root {
+  --selva: #425636;        /* verde de la tapa */
+  --selva-oscura: #2f3e27;
+  --crema: #e9e4c8;        /* línea de los dibujos */
+  --crema-suave: #f6f3e6;
+  --tinta: #26301f;
+  --acento: #b9c48f;
+  --titulo: "Playfair Display SC", Georgia, serif;
+  --texto: "Lora", Georgia, serif;
+}
+
+* { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  margin: 0;
+  font-family: var(--texto);
+  font-size: 1.1rem;
+  line-height: 1.7;
+  color: var(--tinta);
+  background: var(--crema-suave);
+}
+
+img { max-width: 100%; display: block; }
+
+/* Barra superior */
+.barra {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.7rem 1.5rem;
+  background: var(--selva-oscura);
+  color: var(--crema);
+}
+.marca {
+  font-family: var(--titulo);
+  font-size: 1.15rem;
+  color: var(--crema);
+  text-decoration: none;
+  white-space: nowrap;
+}
+.barra nav {
+  display: flex;
+  gap: 1.2rem;
+  overflow-x: auto;
+}
+.barra nav a {
+  color: var(--crema);
+  text-decoration: none;
+  font-size: 0.92rem;
+  white-space: nowrap;
+  opacity: 0.85;
+}
+.barra nav a:hover { opacity: 1; text-decoration: underline; }
+
+/* Portada */
+.portada {
+  display: grid;
+  grid-template-columns: 1.1fr 1fr;
+  align-items: center;
+  gap: 3rem;
+  padding: 4rem 6vw;
+  background: var(--selva);
+  color: var(--crema);
+}
+.pretitulo {
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  font-size: 0.8rem;
+  margin: 0 0 1rem;
+}
+.portada h1 {
+  font-family: var(--titulo);
+  font-weight: 400;
+  font-size: clamp(3.2rem, 8vw, 6rem);
+  line-height: 0.95;
+  margin: 0;
+}
+.portada h1 span { font-size: 0.55em; }
+.titulo-it {
+  font-family: var(--titulo);
+  font-size: 1.5rem;
+  margin: 1rem 0 0;
+  color: var(--acento);
+}
+.frase {
+  font-style: italic;
+  font-size: 1.25rem;
+  border-left: 2px solid var(--acento);
+  padding-left: 1rem;
+  margin: 2rem 0;
+}
+.boton {
+  display: inline-block;
+  padding: 0.75rem 1.6rem;
+  border: 1.5px solid var(--crema);
+  border-radius: 999px;
+  color: var(--crema);
+  text-decoration: none;
+  font-weight: 600;
+}
+.boton:hover { background: var(--crema); color: var(--selva); }
+
+.tapa { margin: 0; }
+.tapa img {
+  width: 100%;
+  max-width: 420px;
+  margin-left: auto;
+  box-shadow: 0 20px 45px rgba(0, 0, 0, 0.35);
+}
+
+/* Secciones */
+.seccion { padding: 4.5rem 6vw; }
+.seccion h2 {
+  font-family: var(--titulo);
+  font-weight: 400;
+  font-size: clamp(2rem, 4vw, 2.8rem);
+  color: var(--selva);
+  margin: 0 0 1rem;
+}
+.intro { font-style: italic; margin-top: 0; }
+.texto-largo { max-width: 46rem; }
+.destacado {
+  font-family: var(--titulo);
+  font-size: 1.5rem;
+}
+
+.seccion-oscura { background: var(--selva); color: var(--crema); }
+.seccion-oscura h2 { color: var(--crema); }
+.seccion-clara { background: var(--crema); }
+
+/* Cuentos */
+.tarjetas {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 1.5rem;
+  margin-top: 2rem;
+}
+.tarjeta {
+  border: 1px solid rgba(233, 228, 200, 0.45);
+  border-radius: 6px;
+  padding: 1.5rem;
+}
+.tarjeta h3 { font-family: var(--titulo); font-weight: 400; margin: 0; font-size: 1.4rem; }
+.autor { color: var(--acento); margin: 0.2rem 0 1rem; }
+
+/* Áreas y docentes */
+.areas {
+  list-style: none;
+  padding: 0;
+  margin: 2rem 0 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 1rem 2rem;
+}
+.areas li {
+  border-top: 1px solid var(--selva);
+  padding-top: 0.6rem;
+}
+.areas span {
+  display: block;
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--selva);
+  font-weight: 600;
+}
+
+/* Italiano */
+.italiano-grid {
+  display: grid;
+  grid-template-columns: 300px 1fr;
+  gap: 3rem;
+  align-items: start;
+  max-width: 70rem;
+}
+.tapa-chica img { max-width: 300px; margin: 0; }
+.nota-borrador {
+  display: inline-block;
+  font-size: 0.85rem;
+  background: var(--crema);
+  color: var(--selva-oscura);
+  padding: 0.3rem 0.7rem;
+  border-radius: 4px;
+}
+
+/* Contenidos que faltan: se ven a propósito, para completarlos */
+.pendiente, .pendiente-linea { opacity: 0.75; }
+.pendiente { border-style: dashed; }
+.pendiente-linea {
+  border: 1px dashed var(--selva);
+  padding: 1rem;
+  border-radius: 6px;
+  max-width: 46rem;
+}
+
+/* Comprar el libro */
+.comprar {
+  margin-top: 2rem;
+  max-width: 46rem;
+  padding: 1.5rem 1.8rem;
+  background: var(--selva);
+  color: var(--crema);
+  border-radius: 6px;
+}
+.comprar p { margin: 0; }
+.comprar-titulo {
+  font-family: var(--titulo);
+  font-size: 1.6rem;
+}
+
+/* Pie */
+.pie {
+  background: var(--selva-oscura);
+  color: var(--crema);
+  text-align: center;
+  padding: 2rem 1rem;
+  font-size: 0.9rem;
+}
+.pie p { margin: 0.2rem 0; }
+
+/* Celular */
+@media (max-width: 760px) {
+  .barra { flex-direction: column; align-items: flex-start; padding: 0.6rem 1rem; }
+  .barra nav { width: 100%; padding-bottom: 0.3rem; }
+  .portada { grid-template-columns: 1fr; padding: 2.5rem 1.5rem; gap: 2rem; }
+  .tapa img { margin: 0 auto; max-width: 320px; }
+  .seccion { padding: 3rem 1.5rem; }
+  .italiano-grid { grid-template-columns: 1fr; gap: 1.5rem; }
+  .tapa-chica img { max-width: 220px; }
+}
